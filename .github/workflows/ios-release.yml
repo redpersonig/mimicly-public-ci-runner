@@ -99,6 +99,7 @@ jobs:
       - name: Install and verify
         run: |
           pnpm install --frozen-lockfile
+          pnpm exec prisma generate
           pnpm --filter @mimicly/mobile-native typecheck
           pnpm test
 
